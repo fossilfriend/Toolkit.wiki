@@ -1,4 +1,4 @@
-## run_coloc
+### Introduction
 
 **NOTE: script was written initially for a specific analysis / needs to be modified for general application; details provided below**
 

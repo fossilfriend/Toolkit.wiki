@@ -2,7 +2,7 @@
 
 script: [run_coloc](https://github.com/fossilfriend/Toolkit/blob/master/Colocalization/bin/run_coloc)
 
-**NOTE: script was written initially for a specific analysis / needs to be modified for general application; details provided below**
+**NOTE: script was written initially for a specific analysis / needs to be modified for general application; details will be provided below as they are discovered.**
 
 > wrapper, executable Rscript that takes a config file that defines the input, executes coloc, processes the result and generates human readable output/graphics
 

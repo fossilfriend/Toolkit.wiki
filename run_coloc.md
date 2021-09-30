@@ -14,7 +14,7 @@
 
 ### Input File formats
 
-* GWAS
+#### GWAS
   * assumes tab-delimited, but can specify alternative delimiter for the condition in config file using `sep` attribute
   * expected fields: 
      * `chr`: required
@@ -25,7 +25,7 @@
      * `beta`: required
      * `variance`: required
 
-* spans / regions
+#### spans / regions
   * tab-delimited
   * expected fields (all required): `label`, `chr`, `start`, `end`
   * **comment out lines [#35-37](https://github.com/fossilfriend/Toolkit/blob/b617271ebe9995f95105d3ad15e63c0e5cdabc7a/Colocalization/bin/run_coloc#L35) as only relevant to specific analysis**
